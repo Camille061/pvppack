@@ -265,10 +265,3 @@ button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .slot-btn, .item-slot, .link-btn { transition: none; }
 }
-/* 
-git init
-git add .
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/Camille061/fasai.git
-git push -u origin main */

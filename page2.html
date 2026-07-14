@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My pack</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<div class="top-head">
+    <img class="imag" src="" alt="">
+    <a  href=""><button id="home-btn">ทั้งหมด</button></a>
+    <a href=""><button id="pvp-pack-btn">เอาไว้ก่อนเลย</button></a>
+    <a href="index.html"><button id="arrow-back-btn"><<</button></a>
+</div>
+
+<body class="background">
+<di class="flame">
+  <div class="contrainer">
+        <img style="width: 90px; height: 70px; margin-top: 5px; margin-left: 3px;" src="img/288-space.png" alt="">
+        <div style="display: flex; flex-direction: column; margin-left: 5px; color: #e1b876;">
+        <p>288ms Space</p>
+        <button style="margin-top: 20px;" class="btn">Link</button>
+        </div>
+        </div>
+     </di>
+     
+    
+          <script>
+  // ฟังปุ่มกดทั้งหน้า
+  window.addEventListener('keydown', function (e) {
+    // เช็คปุ่ม F12 (key หรือ keyCode เผื่อเบราว์เซอร์เก่า)
+    if (e.key === 'F12' || e.keyCode === 123) {
+      e.preventDefault(); // กันไม่ให้เปิด DevTools (กันได้แค่บางกรณี)
+      alert('กดทำไมจ๊ะ!!!');
+    }
+  });
+</script>
+
+<script src="app.js"></script>
+</body>
+
+</html>
